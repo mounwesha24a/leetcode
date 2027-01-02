@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/mounwesha24a/leetcode/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/mounwesha24a/leetcode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/mounwesha24a/leetcode/tree/master/0042-trapping-rain-water) |
 | [0239-sliding-window-maximum](https://github.com/mounwesha24a/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/mounwesha24a/leetcode/tree/master/0485-max-consecutive-ones) |
@@ -15,6 +16,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/mounwesha24a/leetcode/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/mounwesha24a/leetcode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/mounwesha24a/leetcode/tree/master/0042-trapping-rain-water) |
 ## Dynamic Programming
 |  |
